@@ -1,63 +1,159 @@
-# 💱 DevClub Convert Money <br> 
-Conversor de moedas simples, rápido e funcional Desenvolvido com foco em prática de JavaScript e manipulação do DOM 
+# 💰 DevClub Convert Money
 
-<br>
+Um conversor de moedas desenvolvido com **HTML, CSS e JavaScript**, permitindo converter valores de **Real Brasileiro (BRL)** para **Dólar Americano (USD)** ou **Euro (EUR)**.
 
-# 🚀 Demonstração
-🔗 https://rianbr84.github.io/Projeto-conversor-de-moedas/
+O projeto possui uma interface simples e interativa, permitindo que o usuário informe um valor, escolha a moeda desejada e visualize o resultado da conversão.
 
-<br>
+---
 
-# 📌 Funcionalidades
-✔️ Conversão de Real (BRL) para:
+## 🎯 Sobre o Projeto
 
-💵 Dólar (USD)
-💶 Euro (EUR)
+O **DevClub Convert Money** foi desenvolvido como um projeto de prática em **JavaScript**, trabalhando conceitos de manipulação do DOM, eventos, funções e formatação de valores monetários.
 
-✔️ Atualização dinâmica ao clicar no botão <br>
-✔️ Alteração automática de moeda e bandeira <br>
-✔️ Formatação com Intl.NumberFormat
+O usuário pode escolher entre:
 
-<br>
+* 🇧🇷 Real Brasileiro
+* 🇺🇸 Dólar Americano
+* 🇪🇺 Euro
 
-# 🛠️ Tecnologias
-<p> <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/> </p>
+A moeda de destino pode ser alterada através de um campo de seleção, atualizando também o nome e a imagem da moeda exibida na interface.
 
-<br>
+---
 
-# 🎯 Objetivo
-Este projeto foi desenvolvido para:
+## 🚀 Funcionalidades
 
-Praticar manipulação do DOM; Trabalhar com eventos em JavaScript; Aplicar formatação de moedas; Evoluir na organização de código front-end 
+* 💵 Conversão de Real para Dólar
+* 💶 Conversão de Real para Euro
+* 🔄 Alteração dinâmica da moeda de destino
+* 🖼️ Alteração da imagem da moeda
+* 💰 Formatação dos valores monetários
+* 🔢 Entrada de valores pelo usuário
+* ⚡ Conversão através de botão
+* 🎨 Interface visual personalizada
 
-<br>
+---
 
-# 📂 Estrutura do Projeto
-📁 project <br>
-├── index.html <br> 
-├── style.css <br>
-├── scripts.js <br>
-└── assets
+## 🛠️ Tecnologias Utilizadas
 
-<br>
-    
-# ⚙️ Como executar
-Clone o repositório: git clone https://github.com/seu-usuario/seu-repositorio.git
+* **HTML5** — Estrutura da aplicação
+* **CSS3** — Estilização da interface
+* **JavaScript** — Lógica de conversão e interação
+* **Google Fonts** — Fontes utilizadas na interface
 
-Acesse a pasta: cd seu-repositorio
+As fontes utilizadas no projeto são **Oswald** e **Roboto**.
 
-Depois, abra o arquivo index.html no navegador.
+---
 
-<br>
+## 💱 Moedas
 
-# 🔮 Melhorias futuras
-🔗 Integração com API de câmbio em tempo real <br>
-🌍 Suporte a mais moedas <br>
-📱 Responsividade completa <br>
-✅ Validação de entrada de dados <br>
+O conversor trabalha com as seguintes moedas:
 
-<br>
+| Moeda                | Código | Cotação utilizada |
+| -------------------- | ------ | ----------------: |
+| 🇧🇷 Real Brasileiro | BRL    |           R$ 1,00 |
+| 🇺🇸 Dólar Americano | USD    |           R$ 5,20 |
+| 🇪🇺 Euro            | EUR    |           R$ 6,20 |
 
-# 👨‍💻 Autor
-Rian Lucas da Silva 
+> ⚠️ As cotações utilizadas no projeto são valores definidos diretamente no código e servem para fins de estudo. Elas não representam necessariamente as cotações atuais do mercado.
+
+---
+
+## 🧠 Como Funciona
+
+O usuário informa um valor em Real e escolhe a moeda para a qual deseja realizar a conversão.
+
+Por exemplo:
+
+```text
+R$ 100,00 → Dólar
+
+100 ÷ 5,20 = US$ 19,23
+```
+
+Ou:
+
+```text
+R$ 100,00 → Euro
+
+100 ÷ 6,20 = € 16,13
+```
+
+O resultado é formatado utilizando o recurso `Intl.NumberFormat`, permitindo apresentar os valores de acordo com o padrão monetário de cada país.
+
+---
+
+## 🔄 Alteração da Moeda
+
+Ao selecionar outra moeda, a aplicação altera dinamicamente:
+
+* Nome da moeda
+* Imagem da moeda
+* Valor convertido
+
+A aplicação utiliza um evento `change` no campo de seleção para detectar a alteração feita pelo usuário.
+
+---
+
+## 📂 Estrutura do Projeto
+
+```text
+📁 DevClub-Convert-Money
+│
+├── 📁 assets
+│   ├── 🖼️ logo.gif
+│   ├── 🖼️ brasil 2.png
+│   ├── 🖼️ estados-unidos (1) 1.png
+│   ├── 🖼️ euro.png
+│   └── 🖼️ Vector.png
+│
+├── 📄 index.html
+├── 📄 style.css
+└── 📄 scripts.js
+```
+
+Você também pode utilizar a extensão **Live Server** para visualizar o projeto durante o desenvolvimento.
+
+---
+
+## 📚 O que foi praticado
+
+Durante o desenvolvimento deste projeto, foram praticados conceitos importantes de JavaScript:
+
+* Variáveis
+* Funções
+* Condicionais `if`
+* Manipulação do DOM
+* `querySelector()`
+* `getElementById()`
+* `innerHTML`
+* Alteração de atributos com `.src`
+* Eventos com `addEventListener()`
+* Evento `change`
+* Evento `click`
+* `Intl.NumberFormat()`
+* Conversão de valores
+* Seleção de elementos HTML
+* Interação entre JavaScript e HTML
+
+---
+
+## 🎯 Objetivo
+
+O principal objetivo do projeto foi praticar **JavaScript aplicado ao desenvolvimento Front-End**, criando uma aplicação capaz de receber informações do usuário, realizar cálculos e atualizar a interface dinamicamente.
+
+---
+
+## 👨‍💻 Autor
+
+**Rian Lucas**
+
+Desenvolvedor Front-End em costante aprendizado...
+
+---
+
+## 🔗 Link do Projeto
+
+https://riannlucass.github.io/Projeto-conversor-de-moedas/
+
+---
 
